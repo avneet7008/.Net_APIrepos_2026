@@ -1,0 +1,28 @@
+# For more info on HTTP files go to https://aka.ms/vs/httpfile
+GET http://localhost:5120
+
+### 
+GET http://localhost:5120/api/Users
+
+### 
+GET http://localhost:5120/api/Users/1
+
+### 
+POST http://localhost:5120/api/Users
+Content-Type: application/json
+{
+  "id": 1,
+  "name": "test1",
+  "email": "user1@example.com"
+}
+
+### 
+PUT http://localhost:5120/api/Users/1
+Content-Type: application/json
+{
+  "title": "My 1 Blog Post",
+  "body": "This is the content of my 1 blog post."
+}
+### 
+DELETE http://localhost:5120/api/Users/0
+
